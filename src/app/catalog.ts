@@ -7,7 +7,7 @@ import { CourseEntry } from './course-model';
 @Component({
   selector: 'app-catalog',
   imports: [RouterLink, NgOptimizedImage],
-  template: ` <section class="catalog">
+  template: ` <section class="catalog" animate.enter="page-arrival">
     <h1>Мої уроки</h1>
     <p>
       Уроки 1–15 утворюють послідовний курс. Далі — довідник і тематичні заняття для поглиблення

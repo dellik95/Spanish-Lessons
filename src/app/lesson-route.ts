@@ -12,9 +12,7 @@ export async function loadLesson(number: string): Promise<Lesson> {
     return { ...data.default[0], ...entry };
   }
   const file = number.padStart(2, '0');
-  const unit: Unit = (
-    await import(`../data/units/unit-${file}.json`)
-  ).default;
+  const unit: Unit = (await import(`../data/units/unit-${file}.json`)).default;
   const sections: Section[] = unit.blocks.map((block, index) => ({
     id: 'topic-' + (index + 1),
     label: block.title,
@@ -74,7 +72,7 @@ export async function loadLesson(number: string): Promise<Lesson> {
   selector: 'app-lesson-route',
   imports: [LessonView, RouterLink],
   template: ` @if (lessonData.hasValue()) {
-      <app-lesson-view [lesson]="lessonData.value()" />
+      <app-lesson-view [lesson]="lessonData.value()" animate.enter="page-arrival" />
     } @else if (lessonData.error()) {
       <section class="catalog">
         <h1>Урок не відкрився</h1>
