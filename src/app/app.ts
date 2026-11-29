@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, ElementRef, inject, viewChild } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
-import { RouterLink, RouterOutlet } from '@angular/router';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { NavigationEnd, Router, RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
@@ -15,7 +16,19 @@ import { RouterLink, RouterOutlet } from '@angular/router';
         >
       </div>
     </header>
-    <main class="wrap"><router-outlet /></main>
+    <main #content tabindex="0" aria-label="Навчальні матеріали">
+      <div class="wrap"><router-outlet /></div>
+    </main>
     <footer class="wrap"><b lang="es">¡Hola!</b> Іспанська українською</footer>`,
 })
-export class App {}
+export class App {
+  private readonly content = viewChild<ElementRef<HTMLElement>>('content');
+  constructor() {
+    inject(Router)
+      .events.pipe(takeUntilDestroyed())
+      .subscribe((event) => {
+        const main = this.content()?.nativeElement;
+        if (event instanceof NavigationEnd && main) main.scrollTop = 0;
+      });
+  }
+}
