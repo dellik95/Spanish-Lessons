@@ -40,6 +40,21 @@ button {
 button:hover {
   border-color: #b78e7d;
 }
+app-root {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+app-root > main {
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior-y: contain;
+}
+app-root > main > .wrap {
+  padding-bottom: 24px;
+}
 .wrap {
   width: min(1180px, calc(100% - 72px));
   margin: auto;
@@ -400,9 +415,9 @@ footer.wrap {
   gap: 12px;
   color: var(--muted);
   font-size: 13px;
-  padding: 24px 0;
+  padding: 8px 0 max(8px, env(safe-area-inset-bottom));
   border-top: 1px solid var(--line);
-  margin-top: 36px;
+  margin-block: 0;
 }
 footer b {
   font-size: 19px;
