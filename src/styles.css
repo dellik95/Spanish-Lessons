@@ -123,7 +123,7 @@ article {
 .hero {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
-  overflow: hidden;
+  overflow: clip;
   border-radius: 20px;
   background: #f9eadf;
   border: 1px solid #e8d7cb;
@@ -840,7 +840,7 @@ app-lesson-view {
 /* Keep the caption anchored while the illustration moves within its frame. */
 .postcard-preview,
 .hero figure {
-  overflow: hidden;
+  overflow: clip;
 }
 @keyframes arrive {
   from {
