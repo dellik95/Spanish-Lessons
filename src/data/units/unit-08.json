@@ -1,0 +1,282 @@
+{
+  "number": 8,
+  "title": "Мій день і годинник",
+  "intro": "Розкажи про ранок та вечір, прочитай час на циферблаті й домовся про спільний сніданок.",
+  "blocks": [
+    {
+      "title": "Зворотне дієслово по особах",
+      "notes": [
+        "У словнику зворотне дієслово має -se в кінці. У теперішньому часі постав відповідний займенник перед особовою формою. Levantarse буквально описує, як людина підводиться."
+      ],
+      "examples": [
+        [
+          "yo me levanto",
+          "я встаю",
+          "йо ме леба́нто",
+          "ʝo me leˈbanto"
+        ],
+        [
+          "tú te levantas",
+          "ти встаєш",
+          "ту те леба́нтас",
+          "tu te leˈbantas"
+        ],
+        [
+          "ella se levanta",
+          "вона встає",
+          "е́йа се леба́нта",
+          "ˈeʝa se leˈbanta"
+        ],
+        [
+          "nosotros nos levantamos",
+          "ми встаємо",
+          "носо́трос нос лебанта́мос",
+          "noˈsotɾos nos lebanˈtamos"
+        ],
+        [
+          "vosotros os levantáis",
+          "ви встаєте",
+          "босо́трос ос лебанта́йс",
+          "boˈsotɾos os lebanˈtajs"
+        ],
+        [
+          "ellos se levantan",
+          "вони встають",
+          "е́йос се леба́нтан",
+          "ˈeʝos se leˈbantan"
+        ]
+      ]
+    },
+    {
+      "title": "Ритм дня й неправильні форми",
+      "notes": [
+        "У despertarse кореневе e чергується з ie, в acostarse — o з ue. У формах nosotros та vosotros голосна основи зберігається. У salir та hacer окремо запам’ятай першу особу. Ir має власний ряд форм."
+      ],
+      "examples": [
+        [
+          "me despierto, nos despertamos",
+          "я прокидаюся, ми прокидаємося",
+          "ме деспйе́рто нос десперта́мос",
+          "me desˈpjeɾto nos despeɾˈtamos"
+        ],
+        [
+          "me acuesto, nos acostamos",
+          "я лягаю спати, ми лягаємо спати",
+          "ме акуе́сто нос акоста́мос",
+          "me aˈkwesto nos akosˈtamos"
+        ],
+        [
+          "Me ducho antes de desayunar.",
+          "Я приймаю душ перед сніданком.",
+          "ме ду́чо а́нтес де десайуна́р",
+          "me ˈdutʃo ˈantes de desaʝuˈnaɾ"
+        ],
+        [
+          "Salgo de casa temprano.",
+          "Я рано виходжу з дому.",
+          "са́лґо де ка́са темпра́но",
+          "ˈsalɡo de ˈkasa temˈpɾano"
+        ],
+        [
+          "Hago los deberes por la tarde.",
+          "Я роблю домашнє завдання у другій половині дня.",
+          "а́ґо лос дебе́рес пор ла та́рде",
+          "ˈaɡo los deˈbeɾes poɾ la ˈtaɾde"
+        ],
+        [
+          "voy, vas, va, vamos, vais, van",
+          "я йду, ти йдеш, він іде, ми йдемо, ви йдете, вони йдуть",
+          "бой бас ба ба́мос байс бан",
+          "boj bas ba ˈbamos bajs ban"
+        ]
+      ]
+    },
+    {
+      "title": "Котра година?",
+      "notes": [
+        "Для першої години вживай es la una, для решти — son las. Після години додавай хвилини через y. Через menos віднімай хвилини від наступної години. Cuarto — чверть години, media — половина.",
+        "Коли повідомляєш, о котрій щось робиш, уживай a la або a las. Для уточнення часу доби додай de la mañana, de la tarde чи de la noche."
+      ],
+      "examples": [
+        [
+          "Es la una en punto.",
+          "Рівно перша.",
+          "ес ла у́на ен пу́нто",
+          "es la ˈuna en ˈpunto"
+        ],
+        [
+          "Son las siete y cinco.",
+          "Сьома нуль п’ять.",
+          "сон лас сйе́те і сі́нко",
+          "son las ˈsjete i ˈθinko"
+        ],
+        [
+          "Son las ocho y cuarto.",
+          "Восьма п’ятнадцять.",
+          "сон лас о́чо і куа́рто",
+          "son las ˈotʃo i ˈkwaɾto"
+        ],
+        [
+          "Son las nueve y media.",
+          "Дев’ята тридцять.",
+          "сон лас нуе́бе і ме́дйа",
+          "son las ˈnwebe i ˈmedja"
+        ],
+        [
+          "Son las diez menos cuarto.",
+          "За чверть десята, 9:45.",
+          "сон лас дйес ме́нос куа́рто",
+          "son las djeθ ˈmenos ˈkwaɾto"
+        ],
+        [
+          "A la una de la tarde.",
+          "О першій дня.",
+          "а ла у́на де ла та́рде",
+          "a la ˈuna de la ˈtaɾde"
+        ],
+        [
+          "A las diez de la noche.",
+          "О десятій вечора.",
+          "а лас дйес де ла но́че",
+          "a las djeθ de la ˈnotʃe"
+        ]
+      ]
+    },
+    {
+      "title": "Діалог за сніданком",
+      "notes": [
+        "Двоє сусідів узгоджують ранковий розклад. Прочитай за обох, потім змісти кожну дію на пів години. Перед зворотним дієсловом не загуби займенника."
+      ],
+      "examples": [
+        [
+          "¿A qué hora te levantas?",
+          "О котрій ти встаєш?",
+          "а ке о́ра те леба́нтас",
+          "a ke ˈoɾa te leˈbantas"
+        ],
+        [
+          "Me levanto a las siete.",
+          "Я встаю о сьомій.",
+          "ме леба́нто а лас сйе́те",
+          "me leˈbanto a las ˈsjete"
+        ],
+        [
+          "¿Desayunas en casa?",
+          "Ти снідаєш вдома?",
+          "десайу́нас ен ка́са",
+          "desaˈʝunas en ˈkasa"
+        ],
+        [
+          "Sí, desayuno a las siete y media.",
+          "Так, я снідаю о пів на восьму.",
+          "сі десайу́но а лас сйе́те і ме́дйа",
+          "si desaˈʝuno a las ˈsjete i ˈmedja"
+        ],
+        [
+          "¿Salimos a las ocho?",
+          "Вийдемо о восьмій?",
+          "салі́мос а лас о́чо",
+          "saˈlimos a las ˈotʃo"
+        ],
+        [
+          "Sí, vamos juntos.",
+          "Так, ходімо разом.",
+          "сі ба́мос ху́нтос",
+          "si ˈbamos ˈxuntos"
+        ]
+      ]
+    },
+    {
+      "title": "Склади власний розклад",
+      "notes": [
+        "Почни з пробудження. З’єднай наступні дії словами «потім» та «після цього». Наприкінці додай час, коли лягаєш спати."
+      ],
+      "examples": [
+        [
+          "Primero me despierto a las seis.",
+          "Спочатку я прокидаюся о шостій.",
+          "пріме́ро ме деспйе́рто а лас сейс",
+          "pɾiˈmeɾo me desˈpjeɾto a las sejs"
+        ],
+        [
+          "Luego me lavo la cara.",
+          "Потім я вмиваю обличчя.",
+          "луе́ґо ме ла́бо ла ка́ра",
+          "ˈlweɡo me ˈlabo la ˈkaɾa"
+        ],
+        [
+          "Después voy al trabajo.",
+          "Після цього я йду на роботу.",
+          "деспуе́с бой ал траба́хо",
+          "desˈpwes boj al tɾaˈbaxo"
+        ],
+        [
+          "Me acuesto a las once.",
+          "Я лягаю спати об одинадцятій.",
+          "ме акуе́сто а лас о́нсе",
+          "me aˈkwesto a las ˈonθe"
+        ]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Обери форму для «ми встаємо».",
+      "options": [
+        "se levantamos",
+        "nos levantan",
+        "nos levantamos"
+      ],
+      "answer": 2,
+      "why": "Займенник nos та закінчення -amos відповідають nosotros."
+    },
+    {
+      "prompt": "Котра година — las cuatro menos cuarto?",
+      "options": [
+        "4:45",
+        "3:45",
+        "4:15"
+      ],
+      "answer": 1,
+      "why": "Від четвертої віднімаємо чверть години."
+    },
+    {
+      "prompt": "Як сказати «рівно перша»?",
+      "options": [
+        "Es la una en punto.",
+        "Son las una en punto.",
+        "Es el uno en punto."
+      ],
+      "answer": 0,
+      "why": "Для першої години вживаємо однину es la una."
+    },
+    {
+      "prompt": "Доповни «Yo ___ de casa».",
+      "options": [
+        "salo",
+        "sales",
+        "salgo"
+      ],
+      "answer": 2,
+      "why": "Перша особа однини salir має форму salgo."
+    },
+    {
+      "prompt": "Яка форма означає «ми лягаємо спати»?",
+      "options": [
+        "se acuestan",
+        "nos acostamos",
+        "nos acuestamos"
+      ],
+      "answer": 1,
+      "why": "У nosotros коренева o зберігається, а займенник має форму nos."
+    }
+  ],
+  "mission": {
+    "title": "Ранок у будень і вихідний",
+    "prompt": "Зроби дві короткі версії свого ранку. У кожній назви час підйому, дві звичні дії та час виходу. Потім розкажи про ранок іншої людини.",
+    "criteria": [
+      "Зворотний займенник змінюється разом з особою дієслова.",
+      "Час події відрізняється за формою від відповіді на запитання про поточний час."
+    ]
+  }
+}

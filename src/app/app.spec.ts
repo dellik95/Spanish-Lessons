@@ -1,14 +1,25 @@
 import { TestBed } from '@angular/core/testing';
-import { App } from './app';
+import { LessonView } from './lesson-view';
+import course from '../data/course.json';
+import { provideRouter } from '@angular/router';
+
+function createLesson() {
+  const fixture = TestBed.createComponent(LessonView);
+  fixture.componentRef.setInput('lesson', { ...course[0], number: 1 });
+  return fixture;
+}
 
 describe('Spanish lessons', () => {
   beforeEach(async () => {
     localStorage.clear();
-    await TestBed.configureTestingModule({ imports: [App] }).compileComponents();
+    await TestBed.configureTestingModule({
+      imports: [LessonView],
+      providers: [provideRouter([])],
+    }).compileComponents();
   });
 
   it('opens all alphabet cards and their examples', async () => {
-    const fixture = TestBed.createComponent(App);
+    const fixture = createLesson();
     await fixture.whenStable();
     const page: HTMLElement = fixture.nativeElement;
     const letters = page.querySelectorAll<HTMLButtonElement>('.alphabet button');
@@ -19,7 +30,7 @@ describe('Spanish lessons', () => {
   });
 
   it('lets a learner complete the lesson, see corrections and retry the quiz', async () => {
-    const fixture = TestBed.createComponent(App);
+    const fixture = createLesson();
     await fixture.whenStable();
     const page: HTMLElement = fixture.nativeElement;
     async function click(selector: string, index = 0) {
@@ -36,10 +47,10 @@ describe('Spanish lessons', () => {
     expect(fixture.componentInstance.done()).toBe(10);
     await click('app-quiz .primary');
     expect(page.querySelector('app-quiz')?.textContent).toContain('Запитання 1');
-    expect(TestBed.createComponent(App).componentInstance.done()).toBe(10);
+    expect(createLesson().componentInstance.done()).toBe(10);
   });
   it('reveals translations, checks typed answers and remembers vocabulary', async () => {
-    const fixture = TestBed.createComponent(App);
+    const fixture = createLesson();
     const page: HTMLElement = fixture.nativeElement;
     const app = fixture.componentInstance;
     app.openPart(7, false);
@@ -58,6 +69,9 @@ describe('Spanish lessons', () => {
     const items = page.querySelectorAll<HTMLInputElement>('.review-item input');
     expect(items.length).toBe(43);
     items[0].click();
-    expect(TestBed.createComponent(App).componentInstance.knows('Hola')).toBe(true);
+    const reopened = createLesson();
+    reopened.componentInstance.openPart(8, false);
+    await reopened.whenStable();
+    expect(reopened.nativeElement.querySelector('.review-item input').checked).toBe(true);
   });
 });

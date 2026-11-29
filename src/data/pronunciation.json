@@ -1,0 +1,1282 @@
+{
+  "a": {
+    "uk": "а",
+    "ipa": "a"
+  },
+  "abiertas": {
+    "uk": "абйе́ртас",
+    "ipa": "aˈbjeɾtas"
+  },
+  "acuerdo": {
+    "uk": "акуе́рдо",
+    "ipa": "aˈkweɾdo"
+  },
+  "adiós": {
+    "uk": "адйо́с",
+    "ipa": "aˈdjos"
+  },
+  "agua": {
+    "uk": "а́ґуа",
+    "ipa": "ˈaɡwa"
+  },
+  "alejandro": {
+    "uk": "алеха́ндро",
+    "ipa": "aleˈxandɾo"
+  },
+  "amiga": {
+    "uk": "амі́ґа",
+    "ipa": "aˈmiɡa"
+  },
+  "amigo": {
+    "uk": "амі́ґо",
+    "ipa": "aˈmiɡo"
+  },
+  "aprendiendo": {
+    "uk": "апрендйе́ндо",
+    "ipa": "apɾenˈdjendo"
+  },
+  "aquí": {
+    "uk": "акі́",
+    "ipa": "aˈki"
+  },
+  "arroba": {
+    "uk": "арро́ба",
+    "ipa": "aˈroba"
+  },
+  "ayer": {
+    "uk": "айе́р",
+    "ipa": "aˈʝeɾ"
+  },
+  "ayudarle": {
+    "uk": "айуда́рле",
+    "ipa": "aʝuˈdaɾle"
+  },
+  "ayudarme": {
+    "uk": "айуда́рме",
+    "ipa": "aʝuˈdaɾme"
+  },
+  "ayudarte": {
+    "uk": "айуда́рте",
+    "ipa": "aʝuˈdaɾte"
+  },
+  "azul": {
+    "uk": "асу́л",
+    "ipa": "aˈθul"
+  },
+  "año": {
+    "uk": "а́ньо",
+    "ipa": "ˈaɲo"
+  },
+  "bajo": {
+    "uk": "ба́хо",
+    "ipa": "ˈbaxo"
+  },
+  "banco": {
+    "uk": "ба́нко",
+    "ipa": "ˈbanko"
+  },
+  "barco": {
+    "uk": "ба́рко",
+    "ipa": "ˈbaɾko"
+  },
+  "barra": {
+    "uk": "ба́рра",
+    "ipa": "ˈbara"
+  },
+  "bastante": {
+    "uk": "баста́нте",
+    "ipa": "basˈtante"
+  },
+  "be": {
+    "uk": "бе",
+    "ipa": "be"
+  },
+  "bien": {
+    "uk": "бйен",
+    "ipa": "bjen"
+  },
+  "bienvenida": {
+    "uk": "бйембені́да",
+    "ipa": "bjembeˈnida"
+  },
+  "bienvenido": {
+    "uk": "бйембені́до",
+    "ipa": "bjembeˈnido"
+  },
+  "bienvenidos": {
+    "uk": "бйембені́дос",
+    "ipa": "bjembeˈnidos"
+  },
+  "botella": {
+    "uk": "боте́йа",
+    "ipa": "boˈteʝa"
+  },
+  "buen": {
+    "uk": "буен",
+    "ipa": "bwen"
+  },
+  "buena": {
+    "uk": "буе́на",
+    "ipa": "ˈbwena"
+  },
+  "buenas": {
+    "uk": "буе́нас",
+    "ipa": "ˈbwenas"
+  },
+  "bueno": {
+    "uk": "буе́но",
+    "ipa": "ˈbweno"
+  },
+  "buenos": {
+    "uk": "буе́нос",
+    "ipa": "ˈbwenos"
+  },
+  "café": {
+    "uk": "кафе́",
+    "ipa": "kaˈfe"
+  },
+  "calle": {
+    "uk": "ка́йе",
+    "ipa": "ˈkaʝe"
+  },
+  "cansada": {
+    "uk": "канса́да",
+    "ipa": "kanˈsada"
+  },
+  "cansado": {
+    "uk": "канса́до",
+    "ipa": "kanˈsado"
+  },
+  "carlos": {
+    "uk": "ка́рлос",
+    "ipa": "ˈkaɾlos"
+  },
+  "caro": {
+    "uk": "ка́ро",
+    "ipa": "ˈkaɾo"
+  },
+  "carro": {
+    "uk": "ка́рро",
+    "ipa": "ˈkaro"
+  },
+  "casa": {
+    "uk": "ка́са",
+    "ipa": "ˈkasa"
+  },
+  "ce": {
+    "uk": "се",
+    "ipa": "θe"
+  },
+  "cena": {
+    "uk": "се́на",
+    "ipa": "ˈθena"
+  },
+  "cerradas": {
+    "uk": "серра́дас",
+    "ipa": "θeˈradas"
+  },
+  "cerveza": {
+    "uk": "сербе́са",
+    "ipa": "θeɾˈbeθa"
+  },
+  "chao": {
+    "uk": "чао",
+    "ipa": "tʃao"
+  },
+  "chocolate": {
+    "uk": "чокола́те",
+    "ipa": "tʃokoˈlate"
+  },
+  "cine": {
+    "uk": "сі́не",
+    "ipa": "ˈθine"
+  },
+  "cita": {
+    "uk": "сі́та",
+    "ipa": "ˈθita"
+  },
+  "ciudad": {
+    "uk": "сйуда́д",
+    "ipa": "θjuˈdad"
+  },
+  "claro": {
+    "uk": "кла́ро",
+    "ipa": "ˈklaɾo"
+  },
+  "coma": {
+    "uk": "ко́ма",
+    "ipa": "ˈkoma"
+  },
+  "comida": {
+    "uk": "комі́да",
+    "ipa": "koˈmida"
+  },
+  "como": {
+    "uk": "ко́мо",
+    "ipa": "ˈkomo"
+  },
+  "con": {
+    "uk": "кон",
+    "ipa": "kon"
+  },
+  "conocerle": {
+    "uk": "коносе́рле",
+    "ipa": "konoˈθeɾle"
+  },
+  "conocerte": {
+    "uk": "коносе́рте",
+    "ipa": "konoˈθeɾte"
+  },
+  "corazón": {
+    "uk": "корасо́н",
+    "ipa": "koɾaˈθon"
+  },
+  "coro": {
+    "uk": "ко́ро",
+    "ipa": "ˈkoɾo"
+  },
+  "corro": {
+    "uk": "ко́рро",
+    "ipa": "ˈkoro"
+  },
+  "cu": {
+    "uk": "ку",
+    "ipa": "ku"
+  },
+  "cuchara": {
+    "uk": "куча́ра",
+    "ipa": "kuˈtʃaɾa"
+  },
+  "cuál": {
+    "uk": "куал",
+    "ipa": "kwal"
+  },
+  "cuídate": {
+    "uk": "куі́дате",
+    "ipa": "ˈkwidate"
+  },
+  "cuídese": {
+    "uk": "куі́десе",
+    "ipa": "ˈkwidese"
+  },
+  "cómo": {
+    "uk": "ко́мо",
+    "ipa": "ˈkomo"
+  },
+  "de": {
+    "uk": "де",
+    "ipa": "de"
+  },
+  "dedicas": {
+    "uk": "деді́кас",
+    "ipa": "deˈdikas"
+  },
+  "deletrearlo": {
+    "uk": "делетреа́рло",
+    "ipa": "deletɾeˈaɾlo"
+  },
+  "desarrollador": {
+    "uk": "десарройадо́р",
+    "ipa": "desaroʝaˈdoɾ"
+  },
+  "descanses": {
+    "uk": "деска́нсес",
+    "ipa": "desˈkanses"
+  },
+  "despacio": {
+    "uk": "деспа́сйо",
+    "ipa": "desˈpaθjo"
+  },
+  "dice": {
+    "uk": "ді́се",
+    "ipa": "ˈdiθe"
+  },
+  "diez": {
+    "uk": "дйес",
+    "ipa": "djeθ"
+  },
+  "disculpa": {
+    "uk": "діску́лпа",
+    "ipa": "disˈkulpa"
+  },
+  "disculpe": {
+    "uk": "діску́лпе",
+    "ipa": "disˈkulpe"
+  },
+  "diéresis": {
+    "uk": "дйе́ресіс",
+    "ipa": "ˈdjeɾesis"
+  },
+  "doble": {
+    "uk": "до́бле",
+    "ipa": "ˈdoble"
+  },
+  "dos": {
+    "uk": "дос",
+    "ipa": "dos"
+  },
+  "día": {
+    "uk": "ді́а",
+    "ipa": "ˈdia"
+  },
+  "días": {
+    "uk": "ді́ас",
+    "ipa": "ˈdias"
+  },
+  "dónde": {
+    "uk": "до́нде",
+    "ipa": "ˈdonde"
+  },
+  "e": {
+    "uk": "е",
+    "ipa": "e"
+  },
+  "eco": {
+    "uk": "е́ко",
+    "ipa": "ˈeko"
+  },
+  "efe": {
+    "uk": "е́фе",
+    "ipa": "ˈefe"
+  },
+  "el": {
+    "uk": "ел",
+    "ipa": "el"
+  },
+  "ele": {
+    "uk": "е́ле",
+    "ipa": "ˈele"
+  },
+  "ella": {
+    "uk": "е́йа",
+    "ipa": "ˈeʝa"
+  },
+  "ellas": {
+    "uk": "е́йас",
+    "ipa": "ˈeʝas"
+  },
+  "ellos": {
+    "uk": "е́йос",
+    "ipa": "ˈeʝos"
+  },
+  "eme": {
+    "uk": "е́ме",
+    "ipa": "ˈeme"
+  },
+  "en": {
+    "uk": "ен",
+    "ipa": "en"
+  },
+  "encantada": {
+    "uk": "енканта́да",
+    "ipa": "enkanˈtada"
+  },
+  "encantado": {
+    "uk": "енканта́до",
+    "ipa": "enkanˈtado"
+  },
+  "ene": {
+    "uk": "е́не",
+    "ipa": "ˈene"
+  },
+  "enrique": {
+    "uk": "енррі́ке",
+    "ipa": "enˈrike"
+  },
+  "entiendo": {
+    "uk": "ентйе́ндо",
+    "ipa": "enˈtjendo"
+  },
+  "equis": {
+    "uk": "е́кіс",
+    "ipa": "ˈekis"
+  },
+  "eres": {
+    "uk": "е́рес",
+    "ipa": "ˈeɾes"
+  },
+  "erre": {
+    "uk": "е́рре",
+    "ipa": "ˈere"
+  },
+  "es": {
+    "uk": "ес",
+    "ipa": "es"
+  },
+  "escribe": {
+    "uk": "ескрі́бе",
+    "ipa": "esˈkɾibe"
+  },
+  "ese": {
+    "uk": "е́се",
+    "ipa": "ˈese"
+  },
+  "españa": {
+    "uk": "еспа́ня",
+    "ipa": "esˈpaɲa"
+  },
+  "español": {
+    "uk": "еспаньо́л",
+    "ipa": "espaˈɲol"
+  },
+  "esta": {
+    "uk": "е́ста",
+    "ipa": "ˈesta"
+  },
+  "estamos": {
+    "uk": "еста́мос",
+    "ipa": "esˈtamos"
+  },
+  "este": {
+    "uk": "е́сте",
+    "ipa": "ˈeste"
+  },
+  "estoy": {
+    "uk": "есто́й",
+    "ipa": "esˈtoj"
+  },
+  "está": {
+    "uk": "еста́",
+    "ipa": "esˈta"
+  },
+  "estáis": {
+    "uk": "еста́йс",
+    "ipa": "esˈtajs"
+  },
+  "están": {
+    "uk": "еста́н",
+    "ipa": "esˈtan"
+  },
+  "estás": {
+    "uk": "еста́с",
+    "ipa": "esˈtas"
+  },
+  "examen": {
+    "uk": "екса́мен",
+    "ipa": "ekˈsamen"
+  },
+  "exclamación": {
+    "uk": "екскламасйо́н",
+    "ipa": "eksklamaˈθjon"
+  },
+  "eñe": {
+    "uk": "е́нє",
+    "ipa": "ˈeɲe"
+  },
+  "favor": {
+    "uk": "фабо́р",
+    "ipa": "faˈboɾ"
+  },
+  "felices": {
+    "uk": "фелі́сес",
+    "ipa": "feˈliθes"
+  },
+  "fin": {
+    "uk": "фін",
+    "ipa": "fin"
+  },
+  "flor": {
+    "uk": "флор",
+    "ipa": "floɾ"
+  },
+  "gato": {
+    "uk": "ґа́то",
+    "ipa": "ˈɡato"
+  },
+  "ge": {
+    "uk": "хе",
+    "ipa": "xe"
+  },
+  "genial": {
+    "uk": "хенйа́л",
+    "ipa": "xeˈnjal"
+  },
+  "gente": {
+    "uk": "хе́нте",
+    "ipa": "ˈxente"
+  },
+  "gigante": {
+    "uk": "хіґа́нте",
+    "ipa": "xiˈɡante"
+  },
+  "goma": {
+    "uk": "ґо́ма",
+    "ipa": "ˈɡoma"
+  },
+  "gracias": {
+    "uk": "ґра́сйас",
+    "ipa": "ˈɡɾaθjas"
+  },
+  "guerra": {
+    "uk": "ґе́рра",
+    "ipa": "ˈɡera"
+  },
+  "guion": {
+    "uk": "ґйон",
+    "ipa": "ɡjon"
+  },
+  "guitarra": {
+    "uk": "ґіта́рра",
+    "ipa": "ɡiˈtara"
+  },
+  "gusano": {
+    "uk": "ґуса́но",
+    "ipa": "ɡuˈsano"
+  },
+  "gusto": {
+    "uk": "ґу́сто",
+    "ipa": "ˈɡusto"
+  },
+  "habla": {
+    "uk": "а́бла",
+    "ipa": "ˈabla"
+  },
+  "hablar": {
+    "uk": "абла́р",
+    "ipa": "aˈblaɾ"
+  },
+  "hablas": {
+    "uk": "а́блас",
+    "ipa": "ˈablas"
+  },
+  "hablo": {
+    "uk": "а́бло",
+    "ipa": "ˈablo"
+  },
+  "hache": {
+    "uk": "а́че",
+    "ipa": "ˈatʃe"
+  },
+  "hasta": {
+    "uk": "а́ста",
+    "ipa": "ˈasta"
+  },
+  "hay": {
+    "uk": "ай",
+    "ipa": "aj"
+  },
+  "hola": {
+    "uk": "о́ла",
+    "ipa": "ˈola"
+  },
+  "hombre": {
+    "uk": "о́мбре",
+    "ipa": "ˈombɾe"
+  },
+  "hora": {
+    "uk": "о́ра",
+    "ipa": "ˈoɾa"
+  },
+  "hospital": {
+    "uk": "оспіта́л",
+    "ipa": "ospiˈtal"
+  },
+  "hotel": {
+    "uk": "оте́л",
+    "ipa": "oˈtel"
+  },
+  "huevo": {
+    "uk": "уе́бо",
+    "ipa": "ˈwebo"
+  },
+  "i": {
+    "uk": "і",
+    "ipa": "i"
+  },
+  "igualmente": {
+    "uk": "іґуалме́нте",
+    "ipa": "iɡwalˈmente"
+  },
+  "inglés": {
+    "uk": "інґле́с",
+    "ipa": "inˈɡles"
+  },
+  "interrogación": {
+    "uk": "інтерроґасйо́н",
+    "ipa": "interoɡaˈθjon"
+  },
+  "isla": {
+    "uk": "і́сла",
+    "ipa": "ˈisla"
+  },
+  "jamón": {
+    "uk": "хамо́н",
+    "ipa": "xaˈmon"
+  },
+  "jardín": {
+    "uk": "харді́н",
+    "ipa": "xaɾˈdin"
+  },
+  "jefe": {
+    "uk": "хе́фе",
+    "ipa": "ˈxefe"
+  },
+  "josé": {
+    "uk": "хосе́",
+    "ipa": "xoˈse"
+  },
+  "jota": {
+    "uk": "хо́та",
+    "ipa": "ˈxota"
+  },
+  "jueves": {
+    "uk": "хуе́бес",
+    "ipa": "ˈxwebes"
+  },
+  "ka": {
+    "uk": "ка",
+    "ipa": "ka"
+  },
+  "kilo": {
+    "uk": "кі́ло",
+    "ipa": "ˈkilo"
+  },
+  "la": {
+    "uk": "ла",
+    "ipa": "la"
+  },
+  "le": {
+    "uk": "ле",
+    "ipa": "le"
+  },
+  "llama": {
+    "uk": "йа́ма",
+    "ipa": "ˈʝama"
+  },
+  "llamamos": {
+    "uk": "йама́мос",
+    "ipa": "ʝaˈmamos"
+  },
+  "llaman": {
+    "uk": "йа́ман",
+    "ipa": "ˈʝaman"
+  },
+  "llamas": {
+    "uk": "йа́мас",
+    "ipa": "ˈʝamas"
+  },
+  "llamo": {
+    "uk": "йа́мо",
+    "ipa": "ˈʝamo"
+  },
+  "llamáis": {
+    "uk": "йама́йс",
+    "ipa": "ʝaˈmajs"
+  },
+  "llave": {
+    "uk": "йа́бе",
+    "ipa": "ˈʝabe"
+  },
+  "lluvia": {
+    "uk": "йу́бйа",
+    "ipa": "ˈʝubja"
+  },
+  "lo": {
+    "uk": "ло",
+    "ipa": "lo"
+  },
+  "luego": {
+    "uk": "луе́ґо",
+    "ipa": "ˈlweɡo"
+  },
+  "luna": {
+    "uk": "лу́на",
+    "ipa": "ˈluna"
+  },
+  "lunes": {
+    "uk": "лу́нес",
+    "ipa": "ˈlunes"
+  },
+  "mal": {
+    "uk": "мал",
+    "ipa": "mal"
+  },
+  "mano": {
+    "uk": "ма́но",
+    "ipa": "ˈmano"
+  },
+  "mañana": {
+    "uk": "маня́на",
+    "ipa": "maˈɲana"
+  },
+  "me": {
+    "uk": "ме",
+    "ipa": "me"
+  },
+  "menos": {
+    "uk": "ме́нос",
+    "ipa": "ˈmenos"
+  },
+  "mesa": {
+    "uk": "ме́са",
+    "ipa": "ˈmesa"
+  },
+  "mi": {
+    "uk": "мі",
+    "ipa": "mi"
+  },
+  "momento": {
+    "uk": "моме́нто",
+    "ipa": "moˈmento"
+  },
+  "muchas": {
+    "uk": "му́час",
+    "ipa": "ˈmutʃas"
+  },
+  "mucho": {
+    "uk": "му́чо",
+    "ipa": "ˈmutʃo"
+  },
+  "muchísimas": {
+    "uk": "мучі́сімас",
+    "ipa": "muˈtʃisimas"
+  },
+  "muy": {
+    "uk": "муй",
+    "ipa": "muj"
+  },
+  "más": {
+    "uk": "мас",
+    "ipa": "mas"
+  },
+  "médico": {
+    "uk": "ме́діко",
+    "ipa": "ˈmediko"
+  },
+  "mí": {
+    "uk": "мі",
+    "ipa": "mi"
+  },
+  "mío": {
+    "uk": "мі́о",
+    "ipa": "ˈmio"
+  },
+  "música": {
+    "uk": "му́сіка",
+    "ipa": "ˈmusika"
+  },
+  "nada": {
+    "uk": "на́да",
+    "ipa": "ˈnada"
+  },
+  "niña": {
+    "uk": "ні́ня",
+    "ipa": "ˈniɲa"
+  },
+  "niño": {
+    "uk": "ні́ньо",
+    "ipa": "ˈniɲo"
+  },
+  "no": {
+    "uk": "но",
+    "ipa": "no"
+  },
+  "noche": {
+    "uk": "но́че",
+    "ipa": "ˈnotʃe"
+  },
+  "noches": {
+    "uk": "но́чес",
+    "ipa": "ˈnotʃes"
+  },
+  "nombre": {
+    "uk": "но́мбре",
+    "ipa": "ˈnombɾe"
+  },
+  "nos": {
+    "uk": "нос",
+    "ipa": "nos"
+  },
+  "nosotras": {
+    "uk": "носо́трас",
+    "ipa": "noˈsotɾas"
+  },
+  "nosotros": {
+    "uk": "носо́трос",
+    "ipa": "noˈsotɾos"
+  },
+  "nube": {
+    "uk": "ну́бе",
+    "ipa": "ˈnube"
+  },
+  "nuevo": {
+    "uk": "нуе́бо",
+    "ipa": "ˈnwebo"
+  },
+  "o": {
+    "uk": "о",
+    "ipa": "o"
+  },
+  "ocupada": {
+    "uk": "окупа́да",
+    "ipa": "okuˈpada"
+  },
+  "ocupado": {
+    "uk": "окупа́до",
+    "ipa": "okuˈpado"
+  },
+  "ojo": {
+    "uk": "о́хо",
+    "ipa": "ˈoxo"
+  },
+  "oleksandr": {
+    "uk": "олекса́ндр",
+    "ipa": "olekˈsandɾ"
+  },
+  "os": {
+    "uk": "ос",
+    "ipa": "os"
+  },
+  "otra": {
+    "uk": "о́тра",
+    "ipa": "ˈotɾa"
+  },
+  "pablo": {
+    "uk": "па́бло",
+    "ipa": "ˈpablo"
+  },
+  "pan": {
+    "uk": "пан",
+    "ipa": "pan"
+  },
+  "papel": {
+    "uk": "папе́л",
+    "ipa": "paˈpel"
+  },
+  "pasa": {
+    "uk": "па́са",
+    "ipa": "ˈpasa"
+  },
+  "pases": {
+    "uk": "па́сес",
+    "ipa": "ˈpases"
+  },
+  "pe": {
+    "uk": "пе",
+    "ipa": "pe"
+  },
+  "perdona": {
+    "uk": "пердо́на",
+    "ipa": "peɾˈdona"
+  },
+  "perdone": {
+    "uk": "пердо́не",
+    "ipa": "peɾˈdone"
+  },
+  "perdón": {
+    "uk": "пердо́н",
+    "ipa": "peɾˈdon"
+  },
+  "perfectamente": {
+    "uk": "перфектаме́нте",
+    "ipa": "peɾfektaˈmente"
+  },
+  "permiso": {
+    "uk": "пермі́со",
+    "ipa": "peɾˈmiso"
+  },
+  "pero": {
+    "uk": "пе́ро",
+    "ipa": "ˈpeɾo"
+  },
+  "perro": {
+    "uk": "пе́рро",
+    "ipa": "ˈpero"
+  },
+  "pingüino": {
+    "uk": "пінґуі́но",
+    "ipa": "pinˈɡwino"
+  },
+  "placer": {
+    "uk": "пласе́р",
+    "ipa": "plaˈθeɾ"
+  },
+  "playa": {
+    "uk": "пла́йа",
+    "ipa": "ˈplaʝa"
+  },
+  "poco": {
+    "uk": "по́ко",
+    "ipa": "ˈpoko"
+  },
+  "por": {
+    "uk": "пор",
+    "ipa": "poɾ"
+  },
+  "pregunta": {
+    "uk": "преґу́нта",
+    "ipa": "pɾeˈɡunta"
+  },
+  "presento": {
+    "uk": "пресе́нто",
+    "ipa": "pɾeˈsento"
+  },
+  "problema": {
+    "uk": "пробле́ма",
+    "ipa": "pɾoˈblema"
+  },
+  "profesor": {
+    "uk": "професо́р",
+    "ipa": "pɾofeˈsoɾ"
+  },
+  "programador": {
+    "uk": "проґрамадо́р",
+    "ipa": "pɾoɡɾamaˈdoɾ"
+  },
+  "pronto": {
+    "uk": "про́нто",
+    "ipa": "ˈpɾonto"
+  },
+  "pronuncia": {
+    "uk": "прону́нсйа",
+    "ipa": "pɾoˈnunθja"
+  },
+  "próxima": {
+    "uk": "про́ксіма",
+    "ipa": "ˈpɾoksima"
+  },
+  "puede": {
+    "uk": "пуе́де",
+    "ipa": "ˈpwede"
+  },
+  "puedes": {
+    "uk": "пуе́дес",
+    "ipa": "ˈpwedes"
+  },
+  "puedo": {
+    "uk": "пуе́до",
+    "ipa": "ˈpwedo"
+  },
+  "punto": {
+    "uk": "пу́нто",
+    "ipa": "ˈpunto"
+  },
+  "puntos": {
+    "uk": "пу́нтос",
+    "ipa": "ˈpuntos"
+  },
+  "que": {
+    "uk": "ке",
+    "ipa": "ke"
+  },
+  "querer": {
+    "uk": "кере́р",
+    "ipa": "keˈɾeɾ"
+  },
+  "queso": {
+    "uk": "ке́со",
+    "ipa": "ˈkeso"
+  },
+  "quince": {
+    "uk": "кі́нсе",
+    "ipa": "ˈkinθe"
+  },
+  "quién": {
+    "uk": "кйен",
+    "ipa": "kjen"
+  },
+  "qué": {
+    "uk": "ке",
+    "ipa": "ke"
+  },
+  "regular": {
+    "uk": "реґула́р",
+    "ipa": "reɡuˈlaɾ"
+  },
+  "repetir": {
+    "uk": "репеті́р",
+    "ipa": "repeˈtiɾ"
+  },
+  "rosa": {
+    "uk": "ро́са",
+    "ipa": "ˈrosa"
+  },
+  "río": {
+    "uk": "рі́о",
+    "ipa": "ˈrio"
+  },
+  "se": {
+    "uk": "се",
+    "ipa": "se"
+  },
+  "semana": {
+    "uk": "сема́на",
+    "ipa": "seˈmana"
+  },
+  "señor": {
+    "uk": "сеньо́р",
+    "ipa": "seˈɲoɾ"
+  },
+  "si": {
+    "uk": "сі",
+    "ipa": "si"
+  },
+  "siempre": {
+    "uk": "сйе́мпре",
+    "ipa": "ˈsjempɾe"
+  },
+  "siento": {
+    "uk": "сйе́нто",
+    "ipa": "ˈsjento"
+  },
+  "significa": {
+    "uk": "сіґніфі́ка",
+    "ipa": "siɡniˈfika"
+  },
+  "signos": {
+    "uk": "сі́ґнос",
+    "ipa": "ˈsiɡnos"
+  },
+  "software": {
+    "uk": "со́фтуер",
+    "ipa": "ˈsoftweɾ"
+  },
+  "sol": {
+    "uk": "сол",
+    "ipa": "sol"
+  },
+  "solo": {
+    "uk": "со́ло",
+    "ipa": "ˈsolo"
+  },
+  "soy": {
+    "uk": "сой",
+    "ipa": "soj"
+  },
+  "suerte": {
+    "uk": "суе́рте",
+    "ipa": "ˈsweɾte"
+  },
+  "sueños": {
+    "uk": "суе́ньос",
+    "ipa": "ˈsweɲos"
+  },
+  "sábado": {
+    "uk": "са́бадо",
+    "ipa": "ˈsabado"
+  },
+  "sé": {
+    "uk": "се",
+    "ipa": "se"
+  },
+  "sí": {
+    "uk": "сі",
+    "ipa": "si"
+  },
+  "tal": {
+    "uk": "тал",
+    "ipa": "tal"
+  },
+  "tarde": {
+    "uk": "та́рде",
+    "ipa": "ˈtaɾde"
+  },
+  "tardes": {
+    "uk": "та́рдес",
+    "ipa": "ˈtaɾdes"
+  },
+  "taxi": {
+    "uk": "та́ксі",
+    "ipa": "ˈtaksi"
+  },
+  "taza": {
+    "uk": "та́са",
+    "ipa": "ˈtaθa"
+  },
+  "te": {
+    "uk": "те",
+    "ipa": "te"
+  },
+  "teléfono": {
+    "uk": "теле́фоно",
+    "ipa": "teˈlefono"
+  },
+  "tenga": {
+    "uk": "те́нґа",
+    "ipa": "ˈtenɡa"
+  },
+  "tengas": {
+    "uk": "те́нґас",
+    "ipa": "ˈtenɡas"
+  },
+  "tengo": {
+    "uk": "те́нґо",
+    "ipa": "ˈtenɡo"
+  },
+  "ti": {
+    "uk": "ті",
+    "ipa": "ti"
+  },
+  "tienes": {
+    "uk": "тйе́нес",
+    "ipa": "ˈtjenes"
+  },
+  "tilde": {
+    "uk": "ті́лде",
+    "ipa": "ˈtilde"
+  },
+  "tirando": {
+    "uk": "тіра́ндо",
+    "ipa": "tiˈɾando"
+  },
+  "todo": {
+    "uk": "то́до",
+    "ipa": "ˈtodo"
+  },
+  "todos": {
+    "uk": "то́дос",
+    "ipa": "ˈtodos"
+  },
+  "trabajo": {
+    "uk": "траба́хо",
+    "ipa": "tɾaˈbaxo"
+  },
+  "tu": {
+    "uk": "ту",
+    "ipa": "tu"
+  },
+  "té": {
+    "uk": "те",
+    "ipa": "te"
+  },
+  "tú": {
+    "uk": "ту",
+    "ipa": "tu"
+  },
+  "u": {
+    "uk": "у",
+    "ipa": "u"
+  },
+  "ucrania": {
+    "uk": "укра́нйа",
+    "ipa": "uˈkɾanja"
+  },
+  "ucraniana": {
+    "uk": "укранйа́на",
+    "ipa": "ukɾaˈnjana"
+  },
+  "ucraniano": {
+    "uk": "укранйа́но",
+    "ipa": "ukɾaˈnjano"
+  },
+  "un": {
+    "uk": "ун",
+    "ipa": "un"
+  },
+  "una": {
+    "uk": "у́на",
+    "ipa": "ˈuna"
+  },
+  "uno": {
+    "uk": "у́но",
+    "ipa": "ˈuno"
+  },
+  "usted": {
+    "uk": "усте́д",
+    "ipa": "usˈted"
+  },
+  "ustedes": {
+    "uk": "усте́дес",
+    "ipa": "usˈtedes"
+  },
+  "uve": {
+    "uk": "у́бе",
+    "ipa": "ˈube"
+  },
+  "va": {
+    "uk": "ба",
+    "ipa": "ba"
+  },
+  "vaca": {
+    "uk": "ба́ка",
+    "ipa": "ˈbaka"
+  },
+  "vale": {
+    "uk": "ба́ле",
+    "ipa": "ˈbale"
+  },
+  "valencia": {
+    "uk": "бале́нсйа",
+    "ipa": "baˈlenθja"
+  },
+  "vaya": {
+    "uk": "ба́йа",
+    "ipa": "ˈbaʝa"
+  },
+  "vemos": {
+    "uk": "бе́мос",
+    "ipa": "ˈbemos"
+  },
+  "vergüenza": {
+    "uk": "берґуе́нса",
+    "ipa": "beɾˈɡwenθa"
+  },
+  "viaje": {
+    "uk": "бйа́хе",
+    "ipa": "ˈbjaxe"
+  },
+  "vida": {
+    "uk": "бі́да",
+    "ipa": "ˈbida"
+  },
+  "villajoyosa": {
+    "uk": "бійахойо́са",
+    "ipa": "biʝaxoˈʝosa"
+  },
+  "vino": {
+    "uk": "бі́но",
+    "ipa": "ˈbino"
+  },
+  "vives": {
+    "uk": "бі́бес",
+    "ipa": "ˈbibes"
+  },
+  "vivir": {
+    "uk": "бібі́р",
+    "ipa": "biˈbiɾ"
+  },
+  "vivo": {
+    "uk": "бі́бо",
+    "ipa": "ˈbibo"
+  },
+  "vocales": {
+    "uk": "бока́лес",
+    "ipa": "boˈkales"
+  },
+  "vosotras": {
+    "uk": "босо́трас",
+    "ipa": "boˈsotɾas"
+  },
+  "vosotros": {
+    "uk": "босо́трос",
+    "ipa": "boˈsotɾos"
+  },
+  "wifi": {
+    "uk": "уі́фі",
+    "ipa": "ˈwifi"
+  },
+  "y": {
+    "uk": "і",
+    "ipa": "i"
+  },
+  "ye": {
+    "uk": "йе",
+    "ipa": "ʝe"
+  },
+  "yo": {
+    "uk": "йо",
+    "ipa": "ʝo"
+  },
+  "zapato": {
+    "uk": "сапа́то",
+    "ipa": "θaˈpato"
+  },
+  "zeta": {
+    "uk": "се́та",
+    "ipa": "ˈθeta"
+  },
+  "él": {
+    "uk": "ел",
+    "ipa": "el"
+  }
+}

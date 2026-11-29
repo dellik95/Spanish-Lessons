@@ -1,12 +1,6 @@
 import { Component, computed, input, output, signal } from '@angular/core';
 
-interface Question {
-  prompt: string;
-  options: string[];
-  answer: number;
-  why: string;
-}
-
+import { Question } from './course-model';
 @Component({
   selector: 'app-quiz',
   template: ` @if (!ended()) {

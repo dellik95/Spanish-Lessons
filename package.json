@@ -6,7 +6,11 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "prestart": "node scripts/catalog.mjs",
+    "prebuild": "node scripts/catalog.mjs",
+    "pretest": "node scripts/catalog.mjs",
+    "prewatch": "node scripts/catalog.mjs"
   },
   "private": true,
   "packageManager": "npm@11.19.1",
