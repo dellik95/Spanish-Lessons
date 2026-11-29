@@ -19,7 +19,7 @@ import { Question } from './course-model';
         }
       </div>
       @if (picked() !== null) {
-        <p role="status">
+        <p class="learning-note" role="status">
           <strong>{{
             picked() === current().answer
               ? 'Правильно!'

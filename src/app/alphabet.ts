@@ -1,10 +1,12 @@
 import { Component, computed, input, linkedSignal } from '@angular/core';
+import { Hint } from './hint';
+import hints from '../data/hints.json';
 import { Reading } from './reading';
 
 import { Letter } from './course-model';
 @Component({
   selector: 'app-alphabet',
-  imports: [Reading],
+  imports: [Reading, Hint],
   template: `<div class="alphabet">
       @for (l of letters(); track l.letter; let i = $index) {
         <button
@@ -28,12 +30,14 @@ import { Letter } from './course-model';
         <div>
           <strong lang="es">{{ l.word }}</strong> · {{ l.translation
           }}<app-reading [text]="l.word" />
-          <p>{{ l.note }}</p>
+          <p class="learning-note">{{ l.note }}</p>
         </div>
       </div>
+      <app-hint [hint]="hints.pronunciation" />
     }`,
 })
 export class Alphabet {
+  readonly hints = hints;
   readonly letters = input.required<Letter[]>();
   readonly index = linkedSignal({ source: this.letters, computation: () => 0 });
   readonly selected = computed(() => this.letters()[this.index()]);
