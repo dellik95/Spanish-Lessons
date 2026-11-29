@@ -507,3 +507,111 @@ footer b {
     margin-top: 14px;
   }
 }
+.reference {
+  margin: 14px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 15px;
+}
+.reference summary {
+  cursor: pointer;
+  font-weight: 650;
+  font-size: 1.05rem;
+}
+.reference p,
+.table-scroll {
+  margin-top: 12px;
+}
+.table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+th,
+td {
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+th {
+  font-size: 0.86rem;
+  color: var(--muted);
+  background: #faf8f6;
+}
+td .sound {
+  width: 32px;
+  height: 32px;
+}
+app-practice {
+  display: block;
+}
+app-practice h3 {
+  margin: 24px 0 6px;
+}
+.word-grid {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.word-grid button,
+.secondary,
+.translation button {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.secondary {
+  margin: 12px 0;
+  font-weight: 650;
+  color: var(--orange);
+}
+.translation button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  margin: 3px 0;
+}
+.translation p,
+.bank {
+  padding: 8px 12px;
+  background: var(--tint);
+  border-radius: 8px;
+}
+.gap,
+.review-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.gap input {
+  font: inherit;
+  max-width: 9rem;
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid var(--muted);
+}
+.review-item {
+  cursor: pointer;
+}
+.review-item input {
+  accent-color: var(--orange);
+  width: 18px;
+  height: 18px;
+}
+.review-item small {
+  font-size: inherit;
+  color: var(--muted);
+}
+.study {
+  min-width: 0;
+}

@@ -36,7 +36,7 @@
         <div class="meta">
           <span
             ><svg class="icon" aria-hidden="true"><use href="icons.svg#clock" /></svg>
-            {{ lesson().minutes }} хв</span
+            {{ lesson().duration }}</span
           ><span
             ><svg class="icon" aria-hidden="true"><use href="icons.svg#bars" /></svg>
             {{ lesson().level }}</span
@@ -64,7 +64,7 @@
             >
               <span class="step-icon"
                 ><svg class="icon" aria-hidden="true">
-                  <use [attr.href]="'icons.svg#' + (icons[i] || 'book')" /></svg
+                  <use [attr.href]="'icons.svg#' + s.icon" /></svg
               ></span>
               <span>{{ s.label }}</span><small>{{
                 isDone(i) ? '✓' : (i + 1).toString().padStart(2, '0')
@@ -98,8 +98,7 @@
                 (click)="chooseLetter(i)"
                 lang="es"
               >
-                <b>{{ l.letter }}</b
-                ><small>{{ l.name }}</small>
+                <b>{{ l.letter }}</b><small>{{ l.name }}</small>
               </button>
             }
           </div>
@@ -108,6 +107,9 @@
               <span class="big-letter" lang="es">{{ l.letter }}{{ l.letter.toLowerCase() }}</span>
               <div>
                 <strong lang="es">{{ l.word }}</strong> · {{ l.translation }}
+                <p>
+                  Назва літери — <span lang="es">{{ l.name }}</span> (приблизно «{{ l.reading }}»).
+                </p>
                 <p>{{ l.note }}</p>
               </div>
               <button
@@ -120,25 +122,38 @@
             </div>
           }
         }
-        @if (section().phrases; as phrases) {
-          <div class="phrases">
-            @for (phrase of phrases; track phrase.es) {
-              <article>
-                <div>
-                  <h3 lang="es">{{ phrase.es }}</h3>
-                  <strong>{{ phrase.uk }}</strong>
-                  <p>{{ phrase.note }}</p>
-                </div>
-                <button
-                  class="sound"
-                  [attr.aria-label]="'Послухати ' + phrase.es"
-                  (click)="speak(phrase.es)"
+        <app-reference [blocks]="section().blocks" (listen)="speak($event)" />
+        @if (section(); as current) {
+          @if (current.words && current.translations && current.gaps && current.wordBank) {
+            <app-practice
+              [words]="current.words"
+              [translations]="current.translations"
+              [gaps]="current.gaps"
+              [wordBank]="current.wordBank"
+              (listen)="speak($event)"
+            />
+          }
+          @for (list of current.lists; track list.title) {
+            <details class="reference">
+              <summary>
+                {{ list.title }} · {{ countLearned(list.items) }} / {{ list.items.length }}
+              </summary>
+              @for (item of list.items; track item.term) {
+                <label class="review-item"
+                  ><input
+                    type="checkbox"
+                    [checked]="knows(item.term)"
+                    (change)="toggleLearned(item.term)"
+                  /><span
+                    >{{ item.term }}
+                    @if (item.meaning) {
+                      <small> · {{ item.meaning }}</small>
+                    }
+                  </span></label
                 >
-                  <svg class="icon" aria-hidden="true"><use href="icons.svg#sound" /></svg>
-                </button>
-              </article>
-            }
-          </div>
+              }
+            </details>
+          }
         }
         @if (section().questions; as questions) {
           <app-quiz [questions]="questions" (completed)="complete()" />
