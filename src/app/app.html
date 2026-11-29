@@ -1,0 +1,156 @@
+<header>
+  <div class="wrap top">
+    <button class="brand" aria-label="¡Hola! До списку уроків" (click)="catalog.set(true)">
+      <img ngSrc="mark.svg" alt="" width="40" height="40" /><b lang="es">¡Hola!</b></button
+    ><span class="strap">Іспанська українською</span
+    ><button class="course-btn" (click)="catalog.set(!catalog())">
+      <svg class="icon" aria-hidden="true"><use href="icons.svg#book" /></svg>
+      {{ catalog() ? 'До заняття' : 'Мої уроки' }}
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  @if (catalog()) {
+    <section class="catalog">
+      <h1>Мої уроки</h1>
+      @for (item of lessons; track item.id; let i = $index) {
+        <button class="course-card" (click)="enterLesson(item)">
+          <span class="overline">Урок {{ i + 1 }}</span>
+          <h2>{{ item.title }}</h2>
+          <span>{{ item.intro }}</span>
+        </button>
+      }
+    </section>
+  } @else {
+    <nav class="crumb" aria-label="Навігаційний шлях">
+      <button (click)="catalog.set(true)">Мої уроки</button><span>›</span>Урок
+      {{ lessons.indexOf(lesson()) + 1 }}
+    </nav>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="lesson-tag"
+          >УРОК {{ (lessons.indexOf(lesson()) + 1).toString().padStart(2, '0') }}</span
+        >
+        <h1>{{ lesson().title }}</h1>
+        <p>{{ lesson().intro }}</p>
+        <div class="meta">
+          <span
+            ><svg class="icon" aria-hidden="true"><use href="icons.svg#clock" /></svg>
+            {{ lesson().minutes }} хв</span
+          ><span
+            ><svg class="icon" aria-hidden="true"><use href="icons.svg#bars" /></svg>
+            {{ lesson().level }}</span
+          >
+        </div>
+      </div>
+      <figure>
+        <img [ngSrc]="lesson().image" fill priority alt="" />
+        <figcaption>
+          <svg class="icon" aria-hidden="true"><use href="icons.svg#pin" /></svg>
+          <span lang="es">{{ lesson().place }}</span>
+        </figcaption>
+      </figure>
+    </section>
+    <div class="workspace">
+      <aside>
+        <h2>Зміст уроку</h2>
+        <nav aria-label="Розділи уроку">
+          @for (s of lesson().sections; track s; let i = $index) {
+            <button
+              class="step"
+              [class.active]="part() === i"
+              [attr.aria-current]="part() === i ? 'step' : null"
+              (click)="openPart(i)"
+            >
+              <span class="step-icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use [attr.href]="'icons.svg#' + (icons[i] || 'book')" /></svg
+              ></span>
+              <span>{{ s.label }}</span><small>{{
+                isDone(i) ? '✓' : (i + 1).toString().padStart(2, '0')
+              }}</small>
+            </button>
+          }
+        </nav>
+        <div class="progress">
+          <div>
+            <span>Твій прогрес</span><b>{{ done() }} / {{ lesson().sections.length }}</b>
+          </div>
+          <progress
+            [value]="done()"
+            [max]="lesson().sections.length"
+            aria-label="Завершено розділів"
+          ></progress>
+        </div>
+      </aside>
+      <section class="study" id="study" tabindex="-1">
+        <div class="study-head">
+          <div class="overline">Розділ {{ (part() + 1).toString().padStart(2, '0') }}</div>
+          <h2>{{ section().title }}</h2>
+          <p>{{ section().description }}</p>
+        </div>
+        @if (section().letters; as letters) {
+          <div class="alphabet">
+            @for (l of letters; track l.letter; let i = $index) {
+              <button
+                [class.selected]="letterIndex() === i"
+                [attr.aria-pressed]="letterIndex() === i"
+                (click)="chooseLetter(i)"
+                lang="es"
+              >
+                <b>{{ l.letter }}</b
+                ><small>{{ l.name }}</small>
+              </button>
+            }
+          </div>
+          @if (letter(); as l) {
+            <div class="letter-detail">
+              <span class="big-letter" lang="es">{{ l.letter }}{{ l.letter.toLowerCase() }}</span>
+              <div>
+                <strong lang="es">{{ l.word }}</strong> · {{ l.translation }}
+                <p>{{ l.note }}</p>
+              </div>
+              <button
+                class="sound"
+                [attr.aria-label]="'Послухати ' + l.word"
+                (click)="speak(l.word)"
+              >
+                <svg class="icon" aria-hidden="true"><use href="icons.svg#sound" /></svg>
+              </button>
+            </div>
+          }
+        }
+        @if (section().phrases; as phrases) {
+          <div class="phrases">
+            @for (phrase of phrases; track phrase.es) {
+              <article>
+                <div>
+                  <h3 lang="es">{{ phrase.es }}</h3>
+                  <strong>{{ phrase.uk }}</strong>
+                  <p>{{ phrase.note }}</p>
+                </div>
+                <button
+                  class="sound"
+                  [attr.aria-label]="'Послухати ' + phrase.es"
+                  (click)="speak(phrase.es)"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="icons.svg#sound" /></svg>
+                </button>
+              </article>
+            }
+          </div>
+        }
+        @if (section().questions; as questions) {
+          <app-quiz [questions]="questions" (completed)="complete()" />
+        }
+        <span role="status">{{ audioMessage() }}</span>
+        @if (part() < lesson().sections.length - 1) {
+          <button class="primary" (click)="complete(); openPart(part() + 1)">
+            Завершити розділ і продовжити
+          </button>
+        }
+      </section>
+    </div>
+  }
+</main>
+<footer class="wrap"><b lang="es">¡Hola!</b> Іспанська українською</footer>
