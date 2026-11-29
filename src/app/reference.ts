@@ -1,13 +1,10 @@
-import { Component, input, output } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { Reading } from './reading';
 
-interface Block {
-  title: string;
-  notes: string[];
-  tables: { headers: string[]; rows: string[][]; audio: number }[];
-}
-
+import { Block } from './course-model';
 @Component({
   selector: 'app-reference',
+  imports: [Reading],
   template: `@for (block of blocks(); track block.title; let first = $first) {
     <details class="reference" [open]="first">
       <summary>{{ block.title }}</summary>
@@ -16,14 +13,11 @@ interface Block {
       }
       @for (table of block.tables; track $index) {
         <div class="table-scroll" tabindex="0" role="region" [attr.aria-label]="block.title">
-          <table>
+          <table [class.phonetic-table]="table.headers.includes('МФА')">
             <thead>
               <tr>
                 @for (h of table.headers; track $index) {
                   <th scope="col">{{ h }}</th>
-                }
-                @if (table.audio >= 0) {
-                  <th scope="col">Звук</th>
                 }
               </tr>
             </thead>
@@ -31,17 +25,15 @@ interface Block {
               @for (row of table.rows; track $index) {
                 <tr>
                   @for (cell of row; track $index; let i = $index) {
-                    <td [attr.lang]="i === table.audio ? 'es' : null">{{ cell }}</td>
-                  }
-                  @if (table.audio >= 0) {
-                    <td>
-                      <button
-                        class="sound"
-                        [attr.aria-label]="'Послухати ' + row[table.audio]"
-                        (click)="listen.emit(row[table.audio])"
-                      >
-                        <svg class="icon" aria-hidden="true"><use href="icons.svg#sound" /></svg>
-                      </button>
+                    <td
+                      [attr.data-label]="table.headers[i]"
+                      [attr.lang]="table.headers[i] === 'Іспанська' ? 'es' : null"
+                    >
+                      @if (table.readingColumns.includes(i)) {
+                        <span lang="es">{{ cell }}</span><app-reading [text]="cell" />
+                      } @else {
+                        {{ cell }}
+                      }
                     </td>
                   }
                 </tr>
@@ -55,5 +47,4 @@ interface Block {
 })
 export class Reference {
   readonly blocks = input.required<Block[]>();
-  readonly listen = output<string>();
 }

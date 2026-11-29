@@ -1,0 +1,231 @@
+{
+  "number": 18,
+  "title": "На прийомі у лікаря",
+  "intro": "Запишись на прийом, назви симптом і тривалість та перепитай, якщо не зрозумів пояснення.",
+  "blocks": [
+    {
+      "title": "Запис і реєстрація",
+      "notes": [
+        "Pedir cita означає «записатися на прийом». Особисті дані підтверджуй лише коли про них питають. Centro de salud — медичний центр, tarjeta sanitaria — медична картка. Тут вивчаємо мову розмови з фахівцем."
+      ],
+      "examples": [
+        [
+          "Quería pedir cita.",
+          "Я хотів би записатися на прийом.",
+          "кері́а педі́р сі́та",
+          "keˈɾia peˈdiɾ ˈθita"
+        ],
+        [
+          "¿Hay alguna hora libre?",
+          "Є вільний час?",
+          "ай алґу́на о́ра лі́бре",
+          "aj alˈɡuna ˈoɾa ˈlibɾe"
+        ],
+        [
+          "Tengo cita con la doctora.",
+          "У мене прийом у лікарки.",
+          "те́нґо сі́та кон ла докто́ра",
+          "ˈtenɡo ˈθita kon la dokˈtoɾa"
+        ],
+        [
+          "Aquí tiene mi tarjeta sanitaria.",
+          "Ось моя медична картка.",
+          "акі́ тйе́не мі тархе́та саніта́рйа",
+          "aˈki ˈtjene mi taɾˈxeta saniˈtaɾja"
+        ],
+        [
+          "¿Cómo se escribe su apellido?",
+          "Як пишеться ваше прізвище?",
+          "ко́мо се ескрі́бе су апейі́до",
+          "ˈkomo se esˈkɾibe su apeˈʝido"
+        ]
+      ]
+    },
+    {
+      "title": "Симптом і частина тіла",
+      "notes": [
+        "Doler узгоджується з тим, що болить: одна частина — duele, кілька — duelen. Людину позначає me, te, le тощо. З частиною тіла зазвичай уживають означений артикль. Для стану підійдуть tengo + іменник та estoy + прикметник."
+      ],
+      "examples": [
+        [
+          "Me duele la cabeza.",
+          "У мене болить голова.",
+          "ме дуе́ле ла кабе́са",
+          "me ˈdwele la kaˈbeθa"
+        ],
+        [
+          "Me duelen las piernas.",
+          "У мене болять ноги.",
+          "ме дуе́лен лас пйе́рнас",
+          "me ˈdwelen las ˈpjeɾnas"
+        ],
+        [
+          "Tengo tos.",
+          "У мене кашель.",
+          "те́нґо тос",
+          "ˈtenɡo tos"
+        ],
+        [
+          "Tengo fiebre.",
+          "У мене гарячка.",
+          "те́нґо фйе́бре",
+          "ˈtenɡo ˈfjebɾe"
+        ],
+        [
+          "Estoy mareada.",
+          "У мене паморочиться голова. (говорить жінка)",
+          "есто́й мареа́да",
+          "esˈtoj maɾeˈada"
+        ],
+        [
+          "Me duele al caminar.",
+          "Мені болить, коли я ходжу.",
+          "ме дуе́ле ал каміна́р",
+          "me ˈdwele al kamiˈnaɾ"
+        ]
+      ]
+    },
+    {
+      "title": "Відколи і як часто?",
+      "notes": [
+        "Desde + момент називає початок. Desde hace + тривалість показує, скільки триває стан. Якщо він триває дотепер, природним буде presente. Розрізняй siempre, a veces та solo por la noche."
+      ],
+      "examples": [
+        [
+          "Tengo tos desde el lunes.",
+          "Я кашляю з понеділка.",
+          "те́нґо тос де́сде ел лу́нес",
+          "ˈtenɡo tos ˈdesde el ˈlunes"
+        ],
+        [
+          "Me duele desde hace dos días.",
+          "Мені болить уже два дні.",
+          "ме дуе́ле де́сде а́се дос ді́ас",
+          "me ˈdwele ˈdesde ˈaθe dos ˈdias"
+        ],
+        [
+          "A veces me duele aquí.",
+          "Іноді мені болить тут.",
+          "а бе́сес ме дуе́ле акі́",
+          "a ˈbeθes me ˈdwele aˈki"
+        ],
+        [
+          "Solo me pasa por la noche.",
+          "Це трапляється зі мною лише вночі.",
+          "со́ло ме па́са пор ла но́че",
+          "ˈsolo me ˈpasa poɾ la ˈnotʃe"
+        ],
+        [
+          "¿Desde cuándo tiene fiebre?",
+          "Відколи у вас гарячка?",
+          "де́сде куа́ндо тйе́не фйе́бре",
+          "ˈdesde ˈkwando ˈtjene ˈfjebɾe"
+        ]
+      ]
+    },
+    {
+      "title": "Діалог і перепитування",
+      "notes": [
+        "Прочитай роль пацієнта. Назви один симптом і час появи, потім попроси повторити інформацію. Заміни cabeza на pies і зміни форму doler."
+      ],
+      "examples": [
+        [
+          "¿Qué le pasa?",
+          "Що вас турбує?",
+          "ке ле па́са",
+          "ke le ˈpasa"
+        ],
+        [
+          "Me duele la cabeza.",
+          "У мене болить голова.",
+          "ме дуе́ле ла кабе́са",
+          "me ˈdwele la kaˈbeθa"
+        ],
+        [
+          "¿Desde cuándo?",
+          "Відколи?",
+          "де́сде куа́ндо",
+          "ˈdesde ˈkwando"
+        ],
+        [
+          "Desde ayer por la tarde.",
+          "З учорашнього дня після обіду.",
+          "де́сде айе́р пор ла та́рде",
+          "ˈdesde aˈʝeɾ poɾ la ˈtaɾde"
+        ],
+        [
+          "¿Puede repetirlo más despacio?",
+          "Можете повторити повільніше?",
+          "пуе́де репеті́рло мас деспа́сйо",
+          "ˈpwede repeˈtiɾlo mas desˈpaθjo"
+        ],
+        [
+          "¿Puede escribirlo, por favor?",
+          "Можете це записати, будь ласка?",
+          "пуе́де ескрібі́рло пор фабо́р",
+          "ˈpwede eskɾiˈbiɾlo poɾ faˈboɾ"
+        ]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Як сказати, що болять обидві ноги?",
+      "options": [
+        "Me duelen las piernas.",
+        "Me duele las piernas.",
+        "Soy dolor de piernas."
+      ],
+      "answer": 0,
+      "why": "Las piernas у множині, тому duelen."
+    },
+    {
+      "prompt": "Доповни «Tengo tos … tres días» зі значенням тривалості.",
+      "options": [
+        "desde el",
+        "desde hace",
+        "ayer"
+      ],
+      "answer": 1,
+      "why": "Desde hace вводить кількість часу від початку стану."
+    },
+    {
+      "prompt": "Як попросити запис на прийом?",
+      "options": [
+        "Quería pedir la cuenta.",
+        "Quería hacer la compra.",
+        "Quería pedir cita."
+      ],
+      "answer": 2,
+      "why": "Pedir cita — домовитися про конкретний час прийому."
+    },
+    {
+      "prompt": "Яке питання про початок симптому?",
+      "options": [
+        "¿Desde cuándo le duele?",
+        "¿Dónde le duele?",
+        "¿Cómo se llama?"
+      ],
+      "answer": 0,
+      "why": "Desde cuándo означає «відколи»."
+    },
+    {
+      "prompt": "Як попросити говорити повільніше?",
+      "options": [
+        "¿Cuánto cuesta la cita?",
+        "¿Puede repetirlo más despacio?",
+        "¿Tiene la tarjeta?"
+      ],
+      "answer": 1,
+      "why": "Más despacio означає «повільніше»."
+    }
+  ],
+  "mission": {
+    "title": "Запис і розмова на прийомі",
+    "prompt": "Розіграй розмову для вигаданого пацієнта. Домовся про прийом, назви симптом і його тривалість, а наприкінці попроси пояснити незнайоме слово.",
+    "criteria": [
+      "За твоїм описом зрозуміло, де болить і відколи.",
+      "Форма doler відповідає числу названої частини тіла."
+    ]
+  }
+}

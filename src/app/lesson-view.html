@@ -1,0 +1,110 @@
+<nav class="crumb" aria-label="Навігаційний шлях">
+  <a routerLink="/lessons">Мої уроки</a><span>›</span>Урок
+  {{ lesson().number }}
+</nav>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="lesson-tag">УРОК {{ lesson().number.toString().padStart(2, '0') }}</span>
+    <h1>{{ lesson().title }}</h1>
+    <p>{{ lesson().intro }}</p>
+    <div class="meta">
+      <span
+        ><svg class="icon" aria-hidden="true"><use href="icons.svg#clock" /></svg>
+        {{ lesson().duration }}</span
+      ><span
+        ><svg class="icon" aria-hidden="true"><use href="icons.svg#bars" /></svg>
+        {{ lesson().level }}</span
+      >
+    </div>
+  </div>
+  <figure>
+    <img [ngSrc]="lesson().image" fill priority alt="" />
+    <figcaption>
+      <svg class="icon" aria-hidden="true"><use href="icons.svg#pin" /></svg>
+      <span lang="es">{{ lesson().place }}</span>
+    </figcaption>
+  </figure>
+</section>
+<div class="workspace">
+  <aside>
+    <h2>Зміст уроку</h2>
+    <nav aria-label="Розділи уроку">
+      @for (s of lesson().sections; track s; let i = $index) {
+        <button
+          class="step"
+          [class.active]="part() === i"
+          [attr.aria-current]="part() === i ? 'step' : null"
+          (click)="openPart(i)"
+        >
+          <span class="step-icon"
+            ><svg class="icon" aria-hidden="true">
+              <use [attr.href]="'icons.svg#' + s.icon" /></svg
+          ></span>
+          <span>{{ s.label }}</span><small>{{
+            isDone(i) ? '✓' : (i + 1).toString().padStart(2, '0')
+          }}</small>
+        </button>
+      }
+    </nav>
+    <div class="progress">
+      <div>
+        <span>Твій прогрес</span><b>{{ done() }} / {{ lesson().sections.length }}</b>
+      </div>
+      <progress
+        [value]="done()"
+        [max]="lesson().sections.length"
+        aria-label="Завершено розділів"
+      ></progress>
+    </div>
+  </aside>
+  <section class="study" id="study" tabindex="-1">
+    <div class="study-head">
+      <div class="overline">Розділ {{ (part() + 1).toString().padStart(2, '0') }}</div>
+      <h2>{{ section().title }}</h2>
+      @if (section().description) {
+        <p>{{ section().description }}</p>
+      }
+    </div>
+    @if (section().letters; as letters) {
+      <app-alphabet [letters]="letters" />
+    }
+    <app-reference [blocks]="section().blocks" />
+    @if (section(); as current) {
+      @if (current.words && current.translations && current.gaps && current.wordBank) {
+        <app-practice
+          [words]="current.words"
+          [translations]="current.translations"
+          [gaps]="current.gaps"
+          [wordBank]="current.wordBank"
+        />
+      }
+      @if (current.translations && !current.words) {
+        <app-translation-exercise [translations]="current.translations" />
+      }
+      @if (current.mission; as task) {
+        <app-writing-task [task]="task" [lessonId]="lesson().id" />
+      }
+      @if (current.lists; as lists) {
+        <app-checklist [lists]="lists" [lessonId]="lesson().id" />
+      }
+    }
+    @if (section().questions; as questions) {
+      <app-quiz [questions]="questions" (completed)="complete()" />
+    }
+
+    @if (part() < lesson().sections.length - 1) {
+      <button class="primary" (click)="complete(); openPart(part() + 1)">
+        Завершити розділ і продовжити
+      </button>
+    } @else if (isDone(part())) {
+      <nav class="after-lesson" aria-label="Після уроку">
+        @if (next(); as nextLesson) {
+          <a class="primary" [routerLink]="['/lesson', nextLesson.number]"
+            >До уроку {{ nextLesson.number }}</a
+          >
+        }
+        <a routerLink="/lessons">Повернутися до каталогу</a>
+      </nav>
+    }
+  </section>
+</div>
