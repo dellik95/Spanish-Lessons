@@ -1,11 +1,13 @@
 import { Component, computed, signal } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
 import course from '../data/course.json';
+import { Reference } from './reference';
+import { Practice } from './practice';
 import { Quiz } from './quiz';
 
 @Component({
   selector: 'app-root',
-  imports: [NgOptimizedImage, Quiz],
+  imports: [NgOptimizedImage, Quiz, Reference, Practice],
   templateUrl: './app.html',
 })
 export class App {
@@ -19,11 +21,27 @@ export class App {
   readonly done = computed(() => this.lesson().sections.filter((_, i) => this.isDone(i)).length);
   readonly catalog = signal(false);
   readonly audioMessage = signal('');
-  readonly icons = ['letters', 'chat', 'hand', 'checklist'];
+  readonly learned = signal<string[]>(this.readProgress('hola-learned'));
 
-  private readProgress(): string[] {
+  toggleLearned(term: string) {
+    const key = this.lesson().id + '/' + term;
+    this.learned.update((items) =>
+      items.includes(key) ? items.filter((v) => v !== key) : [...items, key],
+    );
     try {
-      const saved: unknown = JSON.parse(localStorage.getItem('hola-completed') ?? '[]');
+      localStorage.setItem('hola-learned', JSON.stringify(this.learned()));
+    } catch {}
+  }
+  knows(term: string) {
+    return this.learned().includes(this.lesson().id + '/' + term);
+  }
+  countLearned(items: { term: string }[]) {
+    return items.filter((item) => this.knows(item.term)).length;
+  }
+
+  private readProgress(key = 'hola-completed'): string[] {
+    try {
+      const saved: unknown = JSON.parse(localStorage.getItem(key) ?? '[]');
       return Array.isArray(saved) ? saved.filter((v): v is string => typeof v === 'string') : [];
     } catch {
       return [];
@@ -31,12 +49,12 @@ export class App {
   }
 
   isDone(index: number) {
-    return this.finished().includes(this.lesson().id + '/' + index);
+    return this.finished().includes(this.lesson().id + '/' + this.lesson().sections[index].id);
   }
 
   complete() {
     if (this.isDone(this.part())) return;
-    this.finished.update((items) => [...items, this.lesson().id + '/' + this.part()]);
+    this.finished.update((items) => [...items, this.lesson().id + '/' + this.section().id]);
     try {
       localStorage.setItem('hola-completed', JSON.stringify(this.finished()));
     } catch {}
