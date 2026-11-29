@@ -58,53 +58,57 @@
     </div>
   </aside>
   <section class="study" id="study" tabindex="-1">
-    <div class="study-head">
-      <div class="overline">Розділ {{ (part() + 1).toString().padStart(2, '0') }}</div>
-      <h2>{{ section().title }}</h2>
-      @if (section().description) {
-        <p>{{ section().description }}</p>
-      }
-    </div>
-    @if (section().letters; as letters) {
-      <app-alphabet [letters]="letters" />
-    }
-    <app-reference [blocks]="section().blocks" />
-    @if (section(); as current) {
-      @if (current.words && current.translations && current.gaps && current.wordBank) {
-        <app-practice
-          [words]="current.words"
-          [translations]="current.translations"
-          [gaps]="current.gaps"
-          [wordBank]="current.wordBank"
-        />
-      }
-      @if (current.translations && !current.words) {
-        <app-translation-exercise [translations]="current.translations" />
-      }
-      @if (current.mission; as task) {
-        <app-writing-task [task]="task" [lessonId]="lesson().id" />
-      }
-      @if (current.lists; as lists) {
-        <app-checklist [lists]="lists" [lessonId]="lesson().id" />
-      }
-    }
-    @if (section().questions; as questions) {
-      <app-quiz [questions]="questions" (completed)="complete()" />
-    }
-
-    @if (part() < lesson().sections.length - 1) {
-      <button class="primary" (click)="complete(); openPart(part() + 1)">
-        Завершити розділ і продовжити
-      </button>
-    } @else if (isDone(part())) {
-      <nav class="after-lesson" aria-label="Після уроку">
-        @if (next(); as nextLesson) {
-          <a class="primary" [routerLink]="['/lesson', nextLesson.number]"
-            >До уроку {{ nextLesson.number }}</a
-          >
+    @for (active of [section()]; track active.id) {
+      <div animate.enter="section-arrival">
+        <div class="study-head">
+          <div class="overline">Розділ {{ (part() + 1).toString().padStart(2, '0') }}</div>
+          <h2>{{ section().title }}</h2>
+          @if (section().description) {
+            <p>{{ section().description }}</p>
+          }
+        </div>
+        @if (section().letters; as letters) {
+          <app-alphabet [letters]="letters" />
         }
-        <a routerLink="/lessons">Повернутися до каталогу</a>
-      </nav>
+        <app-reference [blocks]="section().blocks" />
+        @if (section(); as current) {
+          @if (current.words && current.translations && current.gaps && current.wordBank) {
+            <app-practice
+              [words]="current.words"
+              [translations]="current.translations"
+              [gaps]="current.gaps"
+              [wordBank]="current.wordBank"
+            />
+          }
+          @if (current.translations && !current.words) {
+            <app-translation-exercise [translations]="current.translations" />
+          }
+          @if (current.mission; as task) {
+            <app-writing-task [task]="task" [lessonId]="lesson().id" />
+          }
+          @if (current.lists; as lists) {
+            <app-checklist [lists]="lists" [lessonId]="lesson().id" />
+          }
+        }
+        @if (section().questions; as questions) {
+          <app-quiz [questions]="questions" (completed)="complete()" />
+        }
+
+        @if (part() < lesson().sections.length - 1) {
+          <button class="primary" (click)="complete(); openPart(part() + 1)">
+            Завершити розділ і продовжити
+          </button>
+        } @else if (isDone(part())) {
+          <nav class="after-lesson" aria-label="Після уроку">
+            @if (next(); as nextLesson) {
+              <a class="primary" [routerLink]="['/lesson', nextLesson.number]"
+                >До уроку {{ nextLesson.number }}</a
+              >
+            }
+            <a routerLink="/lessons">Повернутися до каталогу</a>
+          </nav>
+        }
+      </div>
     }
   </section>
 </div>
