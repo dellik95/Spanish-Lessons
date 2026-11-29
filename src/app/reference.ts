@@ -1,17 +1,27 @@
 import { Component, input } from '@angular/core';
+import { Hint } from './hint';
+import hints from '../data/hints.json';
 import { Reading } from './reading';
 
 import { Block } from './course-model';
 @Component({
   selector: 'app-reference',
-  imports: [Reading],
+  imports: [Reading, Hint],
   template: `@for (block of blocks(); track block.title; let first = $first) {
     <details class="reference" [open]="first">
       <summary>{{ block.title }}</summary>
-      @for (note of block.notes; track note) {
-        <p>{{ note }}</p>
+      @if (block.notes.length) {
+        <div class="learning-note">
+          <strong>Зверни увагу</strong>
+          @for (note of block.notes; track note) {
+            <p>{{ note }}</p>
+          }
+        </div>
       }
       @for (table of block.tables; track $index) {
+        @if (table.readingColumns.length || table.headers.includes('МФА')) {
+          <app-hint [hint]="hints.pronunciation" />
+        }
         <div class="table-scroll" tabindex="0" role="region" [attr.aria-label]="block.title">
           <table [class.phonetic-table]="table.headers.includes('МФА')">
             <thead>
@@ -46,5 +56,6 @@ import { Block } from './course-model';
   }`,
 })
 export class Reference {
+  readonly hints = hints;
   readonly blocks = input.required<Block[]>();
 }
