@@ -1,11 +1,12 @@
 import { Component, computed, signal } from '@angular/core';
+import { NgOptimizedImage } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import entries from '../data/catalog.json';
 import { CourseEntry } from './course-model';
 
 @Component({
   selector: 'app-catalog',
-  imports: [RouterLink],
+  imports: [RouterLink, NgOptimizedImage],
   template: ` <section class="catalog">
     <h1>Мої уроки</h1>
     <p>
@@ -29,11 +30,19 @@ import { CourseEntry } from './course-model';
     <div class="catalog-grid">
       @for (item of matches(); track item.number) {
         <a class="course-card" [routerLink]="['/lesson', item.number]">
-          <span class="overline"
-            >{{ item.number === 16 ? 'Довідник' : 'Урок' }} {{ item.number }}</span
-          >
-          <h2>{{ item.title }}</h2>
-          <p>{{ item.intro }}</p></a
+          <div class="postcard-preview">
+            <img [ngSrc]="'thumbnails/' + item.image" width="520" height="260" alt="" /><span
+              lang="es"
+              >{{ item.place }}</span
+            >
+          </div>
+          <div class="card-copy">
+            <span class="overline"
+              >{{ item.number === 16 ? 'Довідник' : 'Урок' }} {{ item.number }}</span
+            >
+            <h2>{{ item.title }}</h2>
+            <p>{{ item.intro }}</p>
+          </div></a
         >
       } @empty {
         <p>За цим запитом уроків не знайдено.</p>

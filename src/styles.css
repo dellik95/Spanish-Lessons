@@ -623,7 +623,8 @@ a.course-btn:hover {
 .catalog-grid .course-card {
   margin: 0;
   display: block;
-  padding: 20px;
+  overflow: hidden;
+  padding: 0;
 }
 .catalog-grid .course-card p,
 .catalog > p {
@@ -794,4 +795,29 @@ app-lesson-view {
 }
 .mission ul {
   padding-left: 20px;
+}
+
+.postcard-preview {
+  position: relative;
+  background: #252e42;
+}
+.postcard-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+.postcard-preview span {
+  position: absolute;
+  right: 10px;
+  bottom: 9px;
+  background: #fff9ef;
+  color: #342d2b;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+.card-copy {
+  padding: 17px 19px 20px;
 }

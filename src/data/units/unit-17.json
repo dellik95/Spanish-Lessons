@@ -1,5 +1,7 @@
 {
   "number": 17,
+  "place": "Segovia, España",
+  "image": "cities/segovia.webp",
   "title": "Що вже сталося? Pretérito perfecto compuesto",
   "intro": "Розкажи про завершені справи цього тижня та обміняйся враженнями від подорожей.",
   "blocks": [

@@ -1,5 +1,7 @@
 {
   "number": 6,
+  "place": "Granada, España",
+  "image": "cities/granada.webp",
   "title": "Вільний час. Gustar, saber і conocer",
   "intro": "Домовся про спільне дозвілля. Розкажи, що тобі подобається, що ти вмієш і які місця знаєш.",
   "blocks": [

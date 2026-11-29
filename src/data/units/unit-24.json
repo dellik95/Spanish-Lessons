@@ -1,5 +1,7 @@
 {
   "number": 24,
+  "place": "Cáceres, España",
+  "image": "cities/caceres.webp",
   "title": "Haber, estar чи ser?",
   "intro": "Розрізняй наявність, розташування й опис, а також поясни, де відбувається подія.",
   "blocks": [

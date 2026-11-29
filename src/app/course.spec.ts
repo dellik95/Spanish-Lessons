@@ -10,9 +10,13 @@ describe('course material', () => {
     expect(catalog.slice(0, 35).map((item) => item.number)).toEqual(
       Array.from({ length: 35 }, (_, i) => i + 1),
     );
+    expect(new Set(catalog.map((entry) => entry.image)).size).toBe(catalog.length);
+    expect(new Set(catalog.map((entry) => entry.place)).size).toBe(catalog.length);
     for (const entry of catalog) {
       const lesson = await loadLesson(String(entry.number));
       expect(lesson.title).toBe(entry.title);
+      expect(lesson.image).toBe(entry.image);
+      expect(lesson.place).toBe(entry.place);
       expect(new Set(lesson.sections.map((s) => s.id)).size).toBe(lesson.sections.length);
       const quiz = lesson.sections.at(-1)?.questions ?? [];
       expect(quiz.length).toBeGreaterThanOrEqual(5);
