@@ -1,4 +1,6 @@
 export interface CourseEntry {
+  image: string;
+  place: string;
   number: number;
   id: string;
   title: string;
@@ -62,10 +64,10 @@ export interface Lesson extends CourseEntry {
   sections: Section[];
   duration: string;
   level: string;
-  image: string;
-  place: string;
 }
 export interface Unit {
+  place: string;
+  image: string;
   mission: Mission;
   number: number;
   title: string;

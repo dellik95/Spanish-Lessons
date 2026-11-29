@@ -1,5 +1,7 @@
 {
   "number": 23,
+  "place": "Santander, España",
+  "image": "cities/santander.webp",
   "title": "Gustar, encantar, importar, doler та parecer",
   "intro": "Розкажи про смаки, біль і враження та з’ясуй, кому саме щось подобається або здається важливим.",
   "blocks": [

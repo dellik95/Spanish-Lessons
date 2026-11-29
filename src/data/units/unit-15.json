@@ -1,5 +1,7 @@
 {
   "number": 15,
+  "place": "Burgos, España",
+  "image": "cities/burgos.webp",
   "title": "Одяг, погода й власна думка",
   "intro": "Добери одяг для прогулянки, попроси свій розмір і поясни вибір.",
   "blocks": [

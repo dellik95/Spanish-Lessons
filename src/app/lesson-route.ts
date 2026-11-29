@@ -12,7 +12,7 @@ export async function loadLesson(number: string): Promise<Lesson> {
     return { ...data.default[0], ...entry };
   }
   const file = number.padStart(2, '0');
-  const unit: Pick<Unit, 'blocks' | 'questions' | 'mission'> = (
+  const unit: Unit = (
     await import(`../data/units/unit-${file}.json`)
   ).default;
   const sections: Section[] = unit.blocks.map((block, index) => ({
@@ -68,8 +68,6 @@ export async function loadLesson(number: string): Promise<Lesson> {
     sections,
     duration: 'Блоків: ' + unit.blocks.length,
     level: entry.number <= 16 ? 'Початковий курс' : 'Тематичне заняття',
-    image: 'sevilla.webp',
-    place: 'Sevilla, España',
   };
 }
 @Component({

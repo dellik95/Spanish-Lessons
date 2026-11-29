@@ -1,5 +1,7 @@
 {
   "number": 8,
+  "place": "Valencia, España",
+  "image": "cities/valencia.webp",
   "title": "Мій день і годинник",
   "intro": "Розкажи про ранок та вечір, прочитай час на циферблаті й домовся про спільний сніданок.",
   "blocks": [
