@@ -8,8 +8,13 @@ import { Block } from './course-model';
   template: `@for (block of blocks(); track block.title; let first = $first) {
     <details class="reference" [open]="first">
       <summary>{{ block.title }}</summary>
-      @for (note of block.notes; track note) {
-        <p>{{ note }}</p>
+      @if (block.notes.length) {
+        <div class="learning-note">
+          <strong>Зверни увагу</strong>
+          @for (note of block.notes; track note) {
+            <p>{{ note }}</p>
+          }
+        </div>
       }
       @for (table of block.tables; track $index) {
         <div class="table-scroll" tabindex="0" role="region" [attr.aria-label]="block.title">
